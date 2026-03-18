@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday! ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="bg-overlay"></div>
+    
+    <audio id="birthdaySong" src="your song.mp4" preload="auto"></audio>
+
+    <div class="container">
+        <div class="card">
+            <h1 class="title">Happy Birthday To You! 🎂</h1>
+            
+            <button id="mainGiftBtn">Tap for a Surprise 🎁</button>
+
+            <div id="giftContent" class="hidden">
+                <div class="tabs">
+                    <button id="btnTab1" class="tab-link active">Gift 1</button>
+                    <button id="btnTab2" class="tab-link">Gift 2</button>
+                </div>
+
+                <div id="Gift1" class="tab-pane active-pane">
+                    <div class="photo-frame">
+                        <img src="your photo.jpeg" alt="Our Memory" class="profile-pic">
+                    </div>
+                    <div class="content-box">
+                        <h3>Our Favorite Memory ✨</h3>
+                        <p>Remember that beautiful day we spent together? That moment stayed in my heart forever. You make every memory so much more special just by being there and i never forgot that till my last breath.</p>
+                    </div>
+                </div>
+
+                <div id="Gift2" class="tab-pane">
+                    <div class="content-box">
+                        <h3>My Letter to You ✉️</h3>
+                        <p class="letter-text">
+                            Dearest [Madam Ji],<br><br>
+                            Happy Birthday! I wanted to create something unique just for you. Words often fall short of how much you mean to me, but I want you to know you are my favorite person.<br><br>
+                            Watching you grow and being by your side is my favorite part of every day. I hope your day is as beautiful and kind as your heart is.<br><br>
+                            Always with you,<br>
+                            Naresh
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.5.1/dist/confetti.browser.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
